@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENTERLAB — Architecture of Life</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <!-- Spotlight Navigation (always visible) -->
+    <nav class="spotlight-nav" id="spotlight-nav">
+        <div class="spotlight-nav-inner">
+            <div class="nav-spotlight-layer"></div>
+            <div class="nav-ambience-line"></div>
+            <a href="#hero" class="nav-item active" data-section="hero">PROTOCOL</a>
+            <a href="#methodology" class="nav-item" data-section="methodology">METHODOLOGY</a>
+            <a href="#services" class="nav-item" data-section="services">SERVICES</a>
+            <a href="#timeline" class="nav-item" data-section="timeline">TIMELINE</a>
+            <a href="#data" class="nav-item" data-section="data">DATA</a>
+            <a href="#contact" class="nav-item" data-section="contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- Unified Landing Page -->
+    <main class="page-wrapper">
+        <section class="hero-section" id="hero">
+            <canvas id="hero-canvas"></canvas>
+            
+            <nav class="nav-minimal reveal-item">
+                <div>ENTERLAB // PROTOCOL 0.1</div>
+                <div>STATUS: ARCHIVING...</div>
+                <div>EST. 2026</div>
+            </nav>
+
+            <div class="mission-overlay reveal-item">
+                <h2>REWRITING<br>THE ARCHITECTURE<br>OF LIFE</h2>
+                <p>WE OPERATE AT THE INTERSECTION OF COMPUTATIONAL BIOLOGY AND HUMAN DESIGN, ENGINEERING THE FUTURE OF THE SOMATIC FORM.</p>
+            </div>
+
+            <div class="enter-container reveal-item">
+                <button class="enter-btn" id="scroll-down-btn">
+                    <span>EXPLORE PLATFORM</span>
+                    SCROLL —
+                </button>
+            </div>
+        </section>
+
+        <section class="methodology-section" id="methodology">
+            <div class="methodology-grid">
+                <div class="sticky-label reveal-item">
+                    <h2 class="section-label">METHODOLOGY</h2>
+                    <p class="label-desc">A rigid protocol combining zero-latency data processing with organic matter restructuring.</p>
+                </div>
+                
+                <div class="methodology-cards">
+                    <div class="glass-card reveal-item">
+                        <div class="card-id">PHASE 01</div>
+                        <h3>SEQUENCING & ANALYSIS</h3>
+                        <p>Comprehensive base pair analysis coupled with neural mapping to identify architectural bottlenecks.</p>
+                    </div>
+                    <div class="glass-card reveal-item">
+                        <div class="card-id">PHASE 02</div>
+                        <h3>PREDICTIVE MODELING</h3>
+                        <p>Simulating structural enhancements through our proprietary quantum forecasting engine.</p>
+                    </div>
+                    <div class="glass-card reveal-item">
+                        <div class="card-id">PHASE 03</div>
+                        <h3>SYNTHESIS & INTEGRATION</h3>
+                        <p>Deploying targeted nanotech vectors to weave structural upgrades seamlessly into the host biosystem.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Marquee Section -->
+        <section class="marquee-section reveal-item">
+            <div class="marquee-header">
+                <h2>REMOVING THE ROADBLOCKS TO OPTIMIZATION</h2>
+                <p>We filter out the noise, focus on precise genetic pathways, and give you the clarity that lets your biosystem excel.</p>
+            </div>
+            <div class="marquee-wrapper">
+                <div class="marquee-mask"></div>
+                <div class="marquee" style="--duration:45s;">
+                    <span class="badge">NEURAL MAPPING</span>
+                    <span class="badge">GENOME PRESERVATION</span>
+                    <span class="badge">QUANTUM SEQUENCING</span>
+                    <span class="badge">SOMATIC UPGRADES</span>
+                    <span class="badge">COGNITIVE PATHWAYS</span>
+                    <span class="badge">CELLULAR ENHANCEMENT</span>
+                    <!-- Duplicate for infinite scroll -->
+                    <span class="badge">NEURAL MAPPING</span>
+                    <span class="badge">GENOME PRESERVATION</span>
+                    <span class="badge">QUANTUM SEQUENCING</span>
+                    <span class="badge">SOMATIC UPGRADES</span>
+                    <span class="badge">COGNITIVE PATHWAYS</span>
+                    <span class="badge">CELLULAR ENHANCEMENT</span>
+                </div>
+                <div class="marquee reverse" style="--duration:50s;">
+                    <span class="badge">BASE PAIR EDITING</span>
+                    <span class="badge">ZERO-LATENCY STORAGE</span>
+                    <span class="badge">METABOLIC TUNING</span>
+                    <span class="badge">CHROMOSOME ARCHIVING</span>
+                    <span class="badge">STRESS MODULATION</span>
+                    <span class="badge">AESTHETIC SYNC</span>
+                    <!-- Duplicate for infinite scroll -->
+                    <span class="badge">BASE PAIR EDITING</span>
+                    <span class="badge">ZERO-LATENCY STORAGE</span>
+                    <span class="badge">METABOLIC TUNING</span>
+                    <span class="badge">CHROMOSOME ARCHIVING</span>
+                    <span class="badge">STRESS MODULATION</span>
+                    <span class="badge">AESTHETIC SYNC</span>
+                </div>
+                 <div class="marquee" style="--duration:42s;">
+                    <span class="badge">ETHICAL REVIEWED</span>
+                    <span class="badge">SECURE PLANNING</span>
+                    <span class="badge">PRECISION ENGINEERING</span>
+                    <span class="badge">BIO-METRIC SCANNING</span>
+                    <span class="badge">PROPRIETARY FORECASTING</span>
+                    <span class="badge">SECTOR 7 INTEGRATED</span>
+                    <!-- Duplicate for infinite scroll -->
+                    <span class="badge">ETHICAL REVIEWED</span>
+                    <span class="badge">SECURE PLANNING</span>
+                    <span class="badge">PRECISION ENGINEERING</span>
+                    <span class="badge">BIO-METRIC SCANNING</span>
+                    <span class="badge">PROPRIETARY FORECASTING</span>
+                    <span class="badge">SECTOR 7 INTEGRATED</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Featured CRM/Bio-Grid Section -->
+        <section class="featured-grid-section reveal-item">
+            <header class="featured-header">
+                <h2>EMPOWERING BIOSYSTEMS<br>WITH AI-DRIVEN SOLUTIONS.</h2>
+            </header>
+            
+            <div class="featured-grid">
+                <!-- Large Media Card -->
+                <div class="featured-media-card">
+                    <div class="video-container" id="featured-video-container">
+                        <!-- Use an image as poster, wait for click to play video if available, or just use an image for demo -->
+                        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80" alt="Laboratory DNA Sequence" class="media-cover">
+                    </div>
+                </div>
+                
+                <!-- Feature Cards -->
+                <div class="featured-cards-wrapper">
+                    <div class="featured-card">
+                        <h3>PIPELINE TRACKING</h3>
+                        <p>Easily monitor every structural evolution step from first contact to final bio-integration with visual pipelines.</p>
+                    </div>
+                    <div class="featured-card">
+                        <h3>AUTOMATED SYNC</h3>
+                        <p>Use AI-powered vectors to send personalized metabolic adjustments, ensuring seamless progression of host matter.</p>
+                    </div>
+                    <div class="featured-card">
+                        <h3>CUSTOM FORECASTING</h3>
+                        <p>Quickly generate data-rich reports to measure longevity, uncover new optimization loops, and guide decisions.</p>
+                    </div>
+                    <div class="featured-card">
+                        <h3>REMOTE COLLAB</h3>
+                        <p>Share somatic updates instantly, assign sequencing tasks efficiently, and align ethical boards instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="section-label reveal-item">OFFERINGS<br>V. 2.0</div>
+
+            <ul class="service-list">
+                <li class="service-item reveal-item">
+                    <div class="service-id">01:00</div>
+                    <div class="service-content">
+                        <h3>CRISPR SEQUENCING</h3>
+                        <p>BASE PAIR EDITING FOR AESTHETIC &amp; FUNCTIONAL OPTIMIZATION.</p>
+                        <ul class="feature-list">
+                            <li>OCULAR PIGMENT ADJUSTMENT</li>
+                            <li>HEIGHT PROJECTION MODELING</li>
+                            <li>METABOLIC EFFICIENCY TUNING</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="service-item reveal-item">
+                    <div class="service-id">02:45</div>
+                    <div class="service-content">
+                        <h3>CHROMOSOMAL STORAGE</h3>
+                        <p>LONG-TERM BIO-ARCHIVING IN ZERO-DEGRADATION ENVIRONMENTS.</p>
+                        <ul class="feature-list">
+                            <li>OFF-SITE COLD STORAGE</li>
+                            <li>SECURE GENETIC ESTATE PLANNING</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="service-item reveal-item">
+                    <div class="service-id">04:12</div>
+                    <div class="service-content">
+                        <h3>NEURAL SYNCHRONIZATION</h3>
+                        <p>ENHANCING COGNITIVE PATHWAYS VIA NON-INVASIVE METRICS.</p>
+                        <ul class="feature-list">
+                            <li>MEMORY RETENTION UPLIFT</li>
+                            <li>STRESS-RESPONSE MODULATION</li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        
+        <!-- Infinite Logo Slider -->
+        <section class="logo-slider-section reveal-blur">
+            <h3>TRUSTED BY SECTOR 7 BIOSYSTEMS</h3>
+            <div class="logo-slider-container">
+                <div class="logo-blur-left"></div>
+                <div class="logo-track">
+                    <svg viewBox="0 0 180 56"><path d="M34 18.2a2.2 2.2 ... (original SVG path for Retool replaced with text to shorten) ..." /></svg>
+                    <!-- I will use simple generic paths for the logos to prevent token overflow -->
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">VERCEL BIO</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">RAYCAST GEN</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">RETOOL MED</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">REMOTE LAB</text></svg>
+                    <!-- Duplicates -->
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">VERCEL BIO</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">RAYCAST GEN</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">RETOOL MED</text></svg>
+                    <svg viewBox="0 0 180 56"><text x="10" y="35" font-size="20" font-weight="bold">REMOTE LAB</text></svg>
+                </div>
+                <div class="logo-blur-right"></div>
+            </div>
+        </section>
+
+        <!-- Shine Border CTA & Timeline -->
+        <section class="shine-cta-section reveal-scale" id="timeline">
+            <!-- Sparkles BG goes inside this relative container or outside -->
+            <canvas id="sparkles-canvas"></canvas>
+            
+            <div class="shine-border-wrapper">
+                <header style="text-align:center; margin-bottom: 2rem;">
+                    <h2 style="font-size: 2.5rem; text-transform: uppercase;">HOW THE PROTOCOL WORKS</h2>
+                    <p style="color: var(--text-muted);">From sequence mapping to somatic integration.</p>
+                </header>
+                
+                <div class="timeline-container">
+                    <div class="timeline-event">
+                        <div class="timeline-icon-column">
+                            <div class="timeline-icon" style="color: #FF007F; border-color: rgba(255,0,127,0.4);">✓</div>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>GENOME SELECTION</h4>
+                            <p>Browse and select genetic upgrades that fit your optimal progression path.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-icon-column">
+                            <div class="timeline-icon" style="color: #39FF14; border-color: rgba(57,255,20,0.4);">✓</div>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>PROVIDE TISSUE SAMPLE</h4>
+                            <p>Share your sequence base preferences and host requirements.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-icon-column">
+                            <div class="timeline-icon" style="color: #00FFFF; border-color: rgba(0,255,255,0.4);">✓</div>
+                            <div class="timeline-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>RECEIVE LAB MODEL</h4>
+                            <p>Get initial synthetic designs and projected structural models.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-icon-column">
+                            <div class="timeline-icon" style="color: #555; border-color: rgba(0,0,0,0.1);">✓</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>INTEGRATION</h4>
+                            <p>Final files loaded. Bio-deployment begins in secure Sector 7 facilities.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 2rem; position: relative; z-index: 20;">
+                    <button class="cta-btn">PULL SEQUENCE</button>
+                    <button class="cta-btn cta-btn--secondary" style="margin-left:1rem;">BOOK LAB TIME</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="data-section reveal-item" id="data">
+            <!-- Light Lines Effect -->
+            <div class="light-lines">
+                <div class="light-line" style="--x: 10%; --angle: -2deg; --delay: 0s;"></div>
+                <div class="light-line" style="--x: 25%; --angle: 1deg; --delay: 1.2s;"></div>
+                <div class="light-line" style="--x: 42%; --angle: -1deg; --delay: 0.6s;"></div>
+                <div class="light-line" style="--x: 58%; --angle: 2deg; --delay: 1.8s;"></div>
+                <div class="light-line" style="--x: 75%; --angle: -1.5deg; --delay: 0.3s;"></div>
+                <div class="light-line" style="--x: 90%; --angle: 1deg; --delay: 2.4s;"></div>
+            </div>
+            <div class="data-content">
+                <h2>ZERO-LATENCY UPTIME</h2>
+                <p>Our bio-vaults operate with absolute redundancy. We don't just store data; we preserve the essence of human potential.</p>
+            </div>
+        </section>
+
+        <footer class="footer reveal-item" id="contact">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-title">
+                        READY<br>TO<br>EVOLVE?
+                    </div>
+                    <a href="#" class="cta-btn">INQUIRE NOW</a>
+                </div>
+                <div class="legal-block">
+                    ENTERLAB ARCHITECTS, SECTOR 7, BIO-DISTRICT. LICENSED BY THE INTERNATIONAL GENOME BOARD. 
+                    ALL MODIFICATIONS SUBJECT TO ETHICS REVIEW.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
